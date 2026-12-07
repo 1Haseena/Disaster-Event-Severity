@@ -1,2 +1,0 @@
-{"time_utc": "2026-12-07T14:45:47.916812+00:00", "class": 0, "label": "Non-Major Disaster", "model": "Random Forest", "major_model_score": 0.0153}
-{"time_utc": "2026-12-07T14:48:16.546535+00:00", "class": 0, "label": "Non-Major Disaster", "model": "Random Forest", "major_model_score": 0.0292}
