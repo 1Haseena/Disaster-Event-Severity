@@ -1,0 +1,23 @@
+{
+  "rows_raw": 20000,
+  "rows_clean": 20000,
+  "columns": 13,
+  "duplicate_rows_raw": 0,
+  "label_counts": {
+    "0": 11999,
+    "1": 8001
+  },
+  "date_first": "2022-12-08",
+  "date_last": "2025-12-07",
+  "severity_rule_mismatches": 7,
+  "numeric_skew": {
+    "latitude": -1.105646169316801,
+    "longitude": -0.4971086557359531,
+    "severity_level": -0.003133224100942956,
+    "affected_population": 0.08777952070688586,
+    "estimated_economic_loss_usd": 0.8746369133142001,
+    "response_time_hours": -0.009636829248277443,
+    "infrastructure_damage_index": 0.10080022136953488,
+    "is_major_disaster": 0.4080662733973718
+  }
+}
