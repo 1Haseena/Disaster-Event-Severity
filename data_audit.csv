@@ -1,0 +1,14 @@
+,dtype,missing_raw,missing_clean,unique_clean,iqr_flag_count
+affected_population,int64,0,0,16323,0.0
+aid_provided,object,0,0,2,
+date,datetime64[ns],0,0,1096,
+disaster_type,object,0,0,7,
+estimated_economic_loss_usd,float64,0,0,19177,268.0
+event_id,int64,0,0,20000,
+infrastructure_damage_index,float64,0,0,95,0.0
+is_major_disaster,int64,0,0,2,0.0
+latitude,float64,0,0,20000,0.0
+location,object,0,0,8,
+longitude,float64,0,0,20000,0.0
+response_time_hours,float64,0,0,6661,0.0
+severity_level,int64,0,0,10,0.0

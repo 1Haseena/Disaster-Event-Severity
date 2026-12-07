@@ -1,0 +1,7 @@
+model,true_non_major,false_major_alert,missed_major,true_major
+Dummy,7148,0,4841,0
+Logistic Regression,6473,675,699,4142
+Decision Tree,6475,673,730,4111
+Random Forest,6502,646,708,4133
+Linear SVM,6465,683,687,4154
+Gaussian Naive Bayes,6322,826,663,4178
